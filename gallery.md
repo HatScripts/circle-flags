@@ -107,6 +107,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/es.svg" width="96"/><p>Spain (<code>es</code>)</p></div>
   <div><img src="flags/es-variant.svg" width="96"/><p>Spain</p></div>
   <div><img src="flags/es-ar.svg" width="96"/><p>Aragon (<code>es-ar</code>)</p></div>
+  <div><img src="flags/es-as.svg" width="96"/><p>Asturias (<code>es-as</code>)</p></div>
   <div><img src="flags/es-ce.svg" width="96"/><p>Ceuta (<code>es-ce</code>)</p></div>
   <div><img src="flags/es-cn.svg" width="96"/><p>Canary Islands (<code>es-cn</code>)</p></div>
   <div><img src="flags/es-ct.svg" width="96"/><p>Catalonia (<code>es-ct</code>)</p></div>
