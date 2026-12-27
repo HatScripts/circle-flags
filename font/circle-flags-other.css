@@ -1,0 +1,87 @@
+/*!
+ * circle-flags (https://github.com/HatScripts/circle-flags)
+ * Licensed under MIT (https://github.com/HatScripts/circle-flags/blob/gh-pages/LICENSE.md)
+ */
+
+@font-face {
+  font-display: block;
+  font-family: "circle-flags-other";
+  src: url("./fonts/circle-flags-other.woff2?328e16254f937c814ae96d0c159b7e73") format("woff2"),
+url("./fonts/circle-flags-other.woff?328e16254f937c814ae96d0c159b7e73") format("woff");
+}
+
+.circle-flag::before,
+[class^="circle-flag-"]::before,
+[class*=" circle-flag-"]::before {
+  display: inline-block;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.circle-flag-af-emirate::before { content: "\f104"; font-family: "circle-flags-other" !important; }
+.circle-flag-amazigh::before { content: "\f10a"; font-family: "circle-flags-other" !important; }
+.circle-flag-aq-true_south::before { content: "\f10d"; font-family: "circle-flags-other" !important; }
+.circle-flag-artsakh::before { content: "\f110"; font-family: "circle-flags-other" !important; }
+.circle-flag-au-aboriginal::before { content: "\f113"; font-family: "circle-flags-other" !important; }
+.circle-flag-au-torres_strait_islands::before { content: "\f11a"; font-family: "circle-flags-other" !important; }
+.circle-flag-by-historical::before { content: "\f137"; font-family: "circle-flags-other" !important; }
+.circle-flag-crimean_tatar::before { content: "\f150"; font-family: "circle-flags-other" !important; }
+.circle-flag-east_african_federation::before { content: "\f15f"; font-family: "circle-flags-other" !important; }
+.circle-flag-es-variant::before { content: "\f170"; font-family: "circle-flags-other" !important; }
+.circle-flag-european_union::before { content: "\f180"; font-family: "circle-flags-other" !important; }
+.circle-flag-ewe::before { content: "\f181"; font-family: "circle-flags-other" !important; }
+.circle-flag-gagauz::before { content: "\f18d"; font-family: "circle-flags-other" !important; }
+.circle-flag-guarani::before { content: "\f1a5"; font-family: "circle-flags-other" !important; }
+.circle-flag-hausa::before { content: "\f1a8"; font-family: "circle-flags-other" !important; }
+.circle-flag-hmong::before { content: "\f1ab"; font-family: "circle-flags-other" !important; }
+.circle-flag-kanuri::before { content: "\f1de"; font-family: "circle-flags-other" !important; }
+.circle-flag-kashubian::before { content: "\f1df"; font-family: "circle-flags-other" !important; }
+.circle-flag-kikuyu::before { content: "\f1e4"; font-family: "circle-flags-other" !important; }
+.circle-flag-kongo::before { content: "\f1e7"; font-family: "circle-flags-other" !important; }
+.circle-flag-latgale::before { content: "\f302"; font-family: "circle-flags-other" !important; }
+.circle-flag-malayali::before { content: "\f30e"; font-family: "circle-flags-other" !important; }
+.circle-flag-maori::before { content: "\f30f"; font-family: "circle-flags-other" !important; }
+.circle-flag-mq-old::before { content: "\f31c"; font-family: "circle-flags-other" !important; }
+.circle-flag-mt-civil_ensign::before { content: "\f320"; font-family: "circle-flags-other" !important; }
+.circle-flag-navajo::before { content: "\f329"; font-family: "circle-flags-other" !important; }
+.circle-flag-northern_cyprus::before { content: "\f333"; font-family: "circle-flags-other" !important; }
+.circle-flag-occitania::before { content: "\f338"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-checkered::before { content: "\f33a"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-chequered::before { content: "\f33b"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-earth::before { content: "\f33c"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-jolly_roger::before { content: "\f33d"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-klingon::before { content: "\f33e"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-lgbt::before { content: "\f341"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-lgbt-progress::before { content: "\f33f"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-lgbt-transgender::before { content: "\f340"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-mars::before { content: "\f342"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-nato::before { content: "\f343"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-olympics::before { content: "\f344"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-pirate::before { content: "\f345"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-un::before { content: "\f346"; font-family: "circle-flags-other" !important; }
+.circle-flag-other-united_nations::before { content: "\f347"; font-family: "circle-flags-other" !important; }
+.circle-flag-otomi::before { content: "\f348"; font-family: "circle-flags-other" !important; }
+.circle-flag-quechua::before { content: "\f35c"; font-family: "circle-flags-other" !important; }
+.circle-flag-romani::before { content: "\f35f"; font-family: "circle-flags-other" !important; }
+.circle-flag-ru-dpr::before { content: "\f367"; font-family: "circle-flags-other" !important; }
+.circle-flag-ru-lpr::before { content: "\f36e"; font-family: "circle-flags-other" !important; }
+.circle-flag-sami::before { content: "\f376"; font-family: "circle-flags-other" !important; }
+.circle-flag-sealand::before { content: "\f37b"; font-family: "circle-flags-other" !important; }
+.circle-flag-silesian::before { content: "\f382"; font-family: "circle-flags-other" !important; }
+.circle-flag-somaliland::before { content: "\f389"; font-family: "circle-flags-other" !important; }
+.circle-flag-sorbian::before { content: "\f38a"; font-family: "circle-flags-other" !important; }
+.circle-flag-south_ossetia::before { content: "\f38b"; font-family: "circle-flags-other" !important; }
+.circle-flag-soviet_union::before { content: "\f38c"; font-family: "circle-flags-other" !important; }
+.circle-flag-transnistria::before { content: "\f3a2"; font-family: "circle-flags-other" !important; }
+.circle-flag-ua-bpr::before { content: "\f3a8"; font-family: "circle-flags-other" !important; }
+.circle-flag-ua-kpr::before { content: "\f3a9"; font-family: "circle-flags-other" !important; }
+.circle-flag-us-betsy_ross::before { content: "\f3b4"; font-family: "circle-flags-other" !important; }
+.circle-flag-us-confederate_battle::before { content: "\f3b7"; font-family: "circle-flags-other" !important; }
+.circle-flag-wiphala::before { content: "\f3db"; font-family: "circle-flags-other" !important; }
+.circle-flag-yorubaland::before { content: "\f3e0"; font-family: "circle-flags-other" !important; }

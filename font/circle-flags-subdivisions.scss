@@ -1,0 +1,177 @@
+/*!
+ * circle-flags (https://github.com/HatScripts/circle-flags)
+ * Licensed under MIT (https://github.com/HatScripts/circle-flags/blob/gh-pages/LICENSE.md)
+ */
+
+$circle-flags-subdivisions-font: "circle-flags-subdivisions" !default;
+$circle-flags-subdivisions-font-dir: "./fonts" !default;
+$circle-flags-subdivisions-font-file: "#{$circle-flags-subdivisions-font-dir}/#{$circle-flags-subdivisions-font}" !default;
+$circle-flags-subdivisions-font-hash: "191e1145b356b2a9bfb165eab7a2d8f2" !default;
+$circle-flags-subdivisions-font-src: url("#{$circle-flags-subdivisions-font-file}.woff2?#{$circle-flags-subdivisions-font-hash}") format("woff2"),
+                           url("#{$circle-flags-subdivisions-font-file}.woff?#{$circle-flags-subdivisions-font-hash}") format("woff") !default;
+
+@font-face {
+  font-display: block;
+  font-family: $circle-flags-subdivisions-font;
+  src: $circle-flags-subdivisions-font-src;
+}
+
+.circle-flag::before,
+[class^="circle-flag-"]::before,
+[class*=" circle-flag-"]::before {
+  display: inline-block;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+$circle-flags-subdivisions-map: (
+  "au-act": "\f114",
+  "au-nsw": "\f115",
+  "au-nt": "\f116",
+  "au-qld": "\f117",
+  "au-sa": "\f118",
+  "au-tas": "\f119",
+  "au-vic": "\f11b",
+  "au-wa": "\f11c",
+  "bq-bo": "\f12e",
+  "bq-sa": "\f12f",
+  "bq-se": "\f130",
+  "ca-bc": "\f13a",
+  "ca-nu": "\f13b",
+  "ca-qc": "\f13c",
+  "ch-gr": "\f142",
+  "cn-hk": "\f148",
+  "cn-xj": "\f149",
+  "cn-xz": "\f14a",
+  "easter_island": "\f160",
+  "ec-w": "\f161",
+  "es-ar": "\f167",
+  "es-as": "\f168",
+  "es-ce": "\f169",
+  "es-cn": "\f16a",
+  "es-ct": "\f16b",
+  "es-ga": "\f16c",
+  "es-ib": "\f16d",
+  "es-ml": "\f16e",
+  "es-pv": "\f16f",
+  "es-vc": "\f171",
+  "et-af": "\f173",
+  "et-am": "\f174",
+  "et-be": "\f175",
+  "et-ga": "\f176",
+  "et-ha": "\f177",
+  "et-or": "\f178",
+  "et-si": "\f179",
+  "et-sn": "\f17a",
+  "et-so": "\f17b",
+  "et-sw": "\f17c",
+  "et-ti": "\f17d",
+  "fr-20r": "\f187",
+  "fr-bre": "\f188",
+  "fr-cp": "\f189",
+  "gb-con": "\f18e",
+  "gb-eng": "\f18f",
+  "gb-nir": "\f190",
+  "gb-ork": "\f191",
+  "gb-sct": "\f192",
+  "gb-wls": "\f193",
+  "ge-ab": "\f196",
+  "id-jb": "\f1b1",
+  "id-jt": "\f1b2",
+  "in-as": "\f1b7",
+  "in-gj": "\f1b8",
+  "in-ka": "\f1b9",
+  "in-mn": "\f1ba",
+  "in-mz": "\f1bb",
+  "in-or": "\f1bc",
+  "in-tg": "\f1bd",
+  "in-tn": "\f1be",
+  "iq-kr": "\f1c1",
+  "it-21": "\f1c5",
+  "it-23": "\f1c6",
+  "it-25": "\f1c7",
+  "it-32": "\f1c8",
+  "it-34": "\f1c9",
+  "it-36": "\f1ca",
+  "it-42": "\f1cb",
+  "it-45": "\f1cc",
+  "it-52": "\f1cd",
+  "it-55": "\f1ce",
+  "it-57": "\f1cf",
+  "it-62": "\f1d0",
+  "it-65": "\f1d1",
+  "it-67": "\f1d2",
+  "it-72": "\f1d3",
+  "it-75": "\f1d4",
+  "it-77": "\f1d5",
+  "it-78": "\f1d6",
+  "it-82": "\f1d7",
+  "it-88": "\f1d8",
+  "nl-fr": "\f32f",
+  "nl-li": "\f330",
+  "pk-jk": "\f34e",
+  "pk-sd": "\f34f",
+  "pt-20": "\f356",
+  "pt-30": "\f357",
+  "ru-ad": "\f361",
+  "ru-ba": "\f362",
+  "ru-bu": "\f363",
+  "ru-ce": "\f364",
+  "ru-cu": "\f365",
+  "ru-da": "\f366",
+  "ru-in": "\f368",
+  "ru-kb": "\f369",
+  "ru-kc": "\f36a",
+  "ru-kl": "\f36b",
+  "ru-ko": "\f36c",
+  "ru-kr": "\f36d",
+  "ru-mo": "\f36f",
+  "ru-ta": "\f370",
+  "ru-ty": "\f371",
+  "ru-ud": "\f372",
+  "sh-ac": "\f37d",
+  "sh-hl": "\f37e",
+  "sh-ta": "\f37f",
+  "tz-zanzibar": "\f3a6",
+  "us-ak": "\f3af",
+  "us-al": "\f3b0",
+  "us-ar": "\f3b1",
+  "us-as": "\f3b2",
+  "us-az": "\f3b3",
+  "us-ca": "\f3b5",
+  "us-co": "\f3b6",
+  "us-dc": "\f3b8",
+  "us-fl": "\f3b9",
+  "us-ga": "\f3ba",
+  "us-gu": "\f3bb",
+  "us-hi": "\f3bc",
+  "us-in": "\f3bd",
+  "us-md": "\f3be",
+  "us-mn": "\f3bf",
+  "us-mo": "\f3c0",
+  "us-mp": "\f3c1",
+  "us-ms": "\f3c2",
+  "us-nc": "\f3c3",
+  "us-nm": "\f3c4",
+  "us-or": "\f3c5",
+  "us-pr": "\f3c6",
+  "us-ri": "\f3c7",
+  "us-sc": "\f3c8",
+  "us-tn": "\f3c9",
+  "us-tx": "\f3ca",
+  "us-um": "\f3cb",
+  "us-vi": "\f3cc",
+  "us-wa": "\f3cd",
+  "us-wi": "\f3ce",
+  "us-wy": "\f3cf",
+);
+
+@each $flag, $codepoint in $circle-flags-subdivisions-map {
+  .circle-flag-#{$flag}::before { content: $codepoint; font-family: $circle-flags-subdivisions-font !important; }
+}
