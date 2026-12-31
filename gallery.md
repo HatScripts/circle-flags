@@ -19,6 +19,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/ai.svg" width="96"/><p>Anguilla (<code>ai</code>)</p></div>
   <div><img src="flags/al.svg" width="96"/><p>Albania (<code>al</code>)</p></div>
   <div><img src="flags/am.svg" width="96"/><p>Armenia (<code>am</code>)</p></div>
+  <div><img src="flags/amazigh.svg" width="96"/><p>Berbers</p></div>
   <div><img src="flags/an.svg" width="96"/><p>Netherlands Antilles (<code>an</code>)</p></div>
   <div><img src="flags/ao.svg" width="96"/><p>Angola (<code>ao</code>)</p></div>
   <div><img src="flags/aq.svg" width="96"/><p>Antarctica (<code>aq</code>)</p></div>
@@ -74,6 +75,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/ca.svg" width="96"/><p>Canada (<code>ca</code>)</p></div>
   <div><img src="flags/ca-ab.svg" width="96"/><p>Alberta (<code>ca-ab</code>)</p></div>
   <div><img src="flags/ca-bc.svg" width="96"/><p>British Columbia (<code>ca-bc</code>)</p></div>
+  <div><img src="flags/ca-nu.svg" width="96"/><p>Nunavut (<code>ca-nu</code>)</p></div>
   <div><img src="flags/ca-nl.svg" width="96"/><p>Newfoundland and Labrador (<code>ca-nl</code>)</p></div>
   <div><img src="flags/ca-ns.svg" width="96"/><p>Nova Scotia (<code>ca-ns</code>)</p></div>
   <div><img src="flags/ca-on.svg" width="96"/><p>Ontario (<code>ca-on</code>)</p></div>
@@ -94,6 +96,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/co.svg" width="96"/><p>Colombia (<code>co</code>)</p></div>
   <div><img src="flags/cq.svg" width="96"/><p>Sark (<code>cq</code>)</p></div>
   <div><img src="flags/cr.svg" width="96"/><p>Costa Rica (<code>cr</code>)</p></div>
+  <div><img src="flags/crimean_tatar.svg" width="96"/><p>Crimean Tatars</p></div>
   <div><img src="flags/cu.svg" width="96"/><p>Cuba (<code>cu</code>)</p></div>
   <div><img src="flags/cv.svg" width="96"/><p>Cabo Verde (<code>cv</code>)</p></div>
   <div><img src="flags/cw.svg" width="96"/><p>Curaçao (<code>cw</code>)</p></div>
@@ -156,6 +159,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/fr-cp.svg" width="96"/><p>Clipperton Island (<code>fr-cp</code>)</p></div>
   <div><img src="flags/fr-nor.svg" width="96"/><p>Normandy (<code>fr-nor</code>)</p></div>
   <div><img src="flags/ga.svg" width="96"/><p>Gabon (<code>ga</code>)</p></div>
+  <div><img src="flags/gagauz.svg" width="96"/><p>Gagauzia</p></div>
   <div><img src="flags/gb.svg" width="96"/><p>United Kingdom (<code>gb</code>)</p></div>
   <div><img src="flags/gb-con.svg" width="96"/><p>Cornwall (<code>gb-con</code>)</p></div>
   <div><img src="flags/gb-eng.svg" width="96"/><p>England (<code>gb-eng</code>)</p></div>
@@ -240,6 +244,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/jp-27.svg" width="96"/><p>Osaka Prefecture (<code>jp-27</code>)</p></div>
   <div><img src="flags/jp-47.svg" width="96"/><p>Okinawa (<code>jp-47</code>)</p></div>
   <div><img src="flags/kanuri.svg" width="96"/><p>Kanuri</p></div>
+  <div><img src="flags/kashubian.svg" width="96"/><p>Kashubians</p></div>
   <div><img src="flags/ke.svg" width="96"/><p>Kenya (<code>ke</code>)</p></div>
   <div><img src="flags/kg.svg" width="96"/><p>Kyrgyzstan (<code>kg</code>)</p></div>
   <div><img src="flags/kh.svg" width="96"/><p>Cambodia (<code>kh</code>)</p></div>
@@ -254,6 +259,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/ky.svg" width="96"/><p>Cayman Islands (<code>ky</code>)</p></div>
   <div><img src="flags/kz.svg" width="96"/><p>Kazakhstan (<code>kz</code>)</p></div>
   <div><img src="flags/la.svg" width="96"/><p>Laos (<code>la</code>)</p></div>
+  <div><img src="flags/latgale.svg" width="96"/><p>Latgale</p></div>
   <div><img src="flags/lb.svg" width="96"/><p>Lebanon (<code>lb</code>)</p></div>
   <div><img src="flags/lc.svg" width="96"/><p>Saint Lucia (<code>lc</code>)</p></div>
   <div><img src="flags/li.svg" width="96"/><p>Liechtenstein (<code>li</code>)</p></div>
@@ -296,6 +302,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/my-13.svg" width="96"/><p>Sarawak (<code>my-13</code>)</p></div>
   <div><img src="flags/mz.svg" width="96"/><p>Mozambique (<code>mz</code>)</p></div>
   <div><img src="flags/na.svg" width="96"/><p>Namibia (<code>na</code>)</p></div>
+  <div><img src="flags/navajo.svg" width="96"/><p>Navajo Nation</p></div>
   <div><img src="flags/nc.svg" width="96"/><p>New Caledonia (<code>nc</code>)</p></div>
   <div><img src="flags/ne.svg" width="96"/><p>Niger (<code>ne</code>)</p></div>
   <div><img src="flags/nf.svg" width="96"/><p>Norfolk Island (<code>nf</code>)</p></div>
@@ -303,6 +310,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/ni.svg" width="96"/><p>Nicaragua (<code>ni</code>)</p></div>
   <div><img src="flags/nl.svg" width="96"/><p>Netherlands (<code>nl</code>)</p></div>
   <div><img src="flags/nl-fr.svg" width="96"/><p>Friesland (<code>nl-fr</code>)</p></div>
+  <div><img src="flags/nl-li.svg" width="96"/><p>Limburg (<code>nl-li</code>)</p></div>
   <div><img src="flags/no.svg" width="96"/><p>Norway (<code>no</code>)</p></div>
   <div><img src="flags/northern_cyprus.svg" width="96"/><p>Northern Cyprus</p></div>
   <div><img src="flags/np.svg" width="96"/><p>Nepal (<code>np</code>)</p></div>
@@ -336,17 +344,27 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/quechua.svg" width="96"/><p>Quechua</p></div>
   <div><img src="flags/re.svg" width="96"/><p>Réunion (<code>re</code>)</p></div>
   <div><img src="flags/ro.svg" width="96"/><p>Romania (<code>ro</code>)</p></div>
+  <div><img src="flags/romani.svg" width="96"/><p>Romani people</p></div>
   <div><img src="flags/rs.svg" width="96"/><p>Serbia (<code>rs</code>)</p></div>
   <div><img src="flags/ru.svg" width="96"/><p>Russia (<code>ru</code>)</p></div>
+  <div><img src="flags/ru-ad.svg" width="96"/><p>Adygea (<code>ru-ad</code>)</p></div>
   <div><img src="flags/ru-ba.svg" width="96"/><p>Bashkortostan (<code>ru-ba</code>)</p></div>
+  <div><img src="flags/ru-bu.svg" width="96"/><p>Buryatia (<code>ru-bu</code>)</p></div>
   <div><img src="flags/ru-ce.svg" width="96"/><p>Chechnya (<code>ru-ce</code>)</p></div>
   <div><img src="flags/ru-cu.svg" width="96"/><p>Chuvashia (<code>ru-cu</code>)</p></div>
   <div><img src="flags/ru-da.svg" width="96"/><p>Dagestan (<code>ru-da</code>)</p></div>
   <div><img src="flags/ru-dpr.svg" width="96"/><p>Donetsk People's Republic (<code>ru-dpr</code>)</p></div>
+  <div><img src="flags/ru-in.svg" width="96"/><p>Ingushetia (<code>ru-in</code>)</p></div>
+  <div><img src="flags/ru-kb.svg" width="96"/><p>Kabardino-Balkaria (<code>ru-kb</code>)</p></div>
+  <div><img src="flags/ru-kc.svg" width="96"/><p>Karachay-Cherkessia (<code>ru-kc</code>)</p></div>
+  <div><img src="flags/ru-kl.svg" width="96"/><p>Kalmykia (<code>ru-kl</code>)</p></div>
   <div><img src="flags/ru-ko.svg" width="96"/><p>Komi Republic (<code>ru-ko</code>)</p></div>
+  <div><img src="flags/ru-kr.svg" width="96"/><p>Karelia (<code>ru-kr</code>)</p></div>
   <div><img src="flags/ru-lpr.svg" width="96"/><p>Luhansk People's Republic (<code>ru-lpr</code>)</p></div>
+  <div><img src="flags/ru-mo.svg" width="96"/><p>Mordovia (<code>ru-mo</code>)</p></div>
   <div><img src="flags/ru-sa.svg" width="96"/><p>Sakha (Yakutia) (<code>ru-sa</code>)</p></div>
   <div><img src="flags/ru-ta.svg" width="96"/><p>Tatarstan (<code>ru-ta</code>)</p></div>
+  <div><img src="flags/ru-ty.svg" width="96"/><p>Tuva (<code>ru-ty</code>)</p></div>
   <div><img src="flags/ru-ud.svg" width="96"/><p>Udmurtia (<code>ru-ud</code>)</p></div>
   <div><img src="flags/rw.svg" width="96"/><p>Rwanda (<code>rw</code>)</p></div>
   <div><img src="flags/sa.svg" width="96"/><p>Saudi Arabia (<code>sa</code>)</p></div>
@@ -361,6 +379,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/sh-hl.svg" width="96"/><p>Saint Helena (<code>sh-hl</code>)</p></div>
   <div><img src="flags/sh-ta.svg" width="96"/><p>Tristan da Cunha (<code>sh-ta</code>)</p></div>
   <div><img src="flags/si.svg" width="96"/><p>Slovenia (<code>si</code>)</p></div>
+  <div><img src="flags/silesian.svg" width="96"/><p>Silesians</p></div>
   <div><img src="flags/sj.svg" width="96"/><p>Svalbard and Jan Mayen (<code>sj</code>)</p></div>
   <div><img src="flags/sk.svg" width="96"/><p>Slovakia (<code>sk</code>)</p></div>
   <div><img src="flags/sl.svg" width="96"/><p>Sierra Leone (<code>sl</code>)</p></div>
@@ -368,6 +387,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/sn.svg" width="96"/><p>Senegal (<code>sn</code>)</p></div>
   <div><img src="flags/so.svg" width="96"/><p>Somalia (<code>so</code>)</p></div>
   <div><img src="flags/somaliland.svg" width="96"/><p>Somaliland</p></div>
+  <div><img src="flags/sorbian.svg" width="96"/><p>Sorbs</p></div>
   <div><img src="flags/south_ossetia.svg" width="96"/><p>South Ossetia</p></div>
   <div><img src="flags/soviet_union.svg" width="96"/><p>Soviet Union (<code>su</code>)</p></div>
   <div><img src="flags/sr.svg" width="96"/><p>Suriname (<code>sr</code>)</p></div>
@@ -462,36 +482,51 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
 <div class="container">
   <div><img src="flags/language/aa.svg" width="96"><p>Afar (<code>aa</code>)</p></div>
   <div><img src="flags/language/ab.svg" width="96"><p>Abkhazian (<code>ab</code>)</p></div>
+  <div><img src="flags/language/ach.svg" width="96"><p>Acholi (<code>ach</code>)</p></div>
+  <div><img src="flags/language/ady.svg" width="96"><p>Adyghe (<code>ady</code>)</p></div>
   <div><img src="flags/language/af.svg" width="96"><p>Afrikaans (<code>af</code>)</p></div>
   <div><img src="flags/language/ak.svg" width="96"><p>Akan (<code>ak</code>)</p></div>
   <div><img src="flags/language/am.svg" width="96"><p>Amharic (<code>am</code>)</p></div>
   <div><img src="flags/language/an.svg" width="96"><p>Aragonese (<code>an</code>)</p></div>
   <div><img src="flags/language/ar.svg" width="96"><p>Arabic (<code>ar</code>)</p></div>
   <div><img src="flags/language/as.svg" width="96"><p>Assamese (<code>as</code>)</p></div>
+  <div><img src="flags/language/ast.svg" width="96"><p>Asturian (<code>ast</code>)</p></div>
   <div><img src="flags/language/av.svg" width="96"><p>Avaric (<code>av</code>)</p></div>
   <div><img src="flags/language/ay.svg" width="96"><p>Aymara (<code>ay</code>)</p></div>
   <div><img src="flags/language/az.svg" width="96"><p>Azerbaijani (<code>az</code>)</p></div>
   <div><img src="flags/language/ba.svg" width="96"><p>Bashkir (<code>ba</code>)</p></div>
   <div><img src="flags/language/be.svg" width="96"><p>Belarusian (<code>be</code>)</p></div>
+  <div><img src="flags/language/bem.svg" width="96"><p>Bemba (<code>bem</code>)</p></div>
+  <div><img src="flags/language/ber.svg" width="96"><p>Berber languages (<code>ber</code>)</p></div>
   <div><img src="flags/language/bg.svg" width="96"><p>Bulgarian (<code>bg</code>)</p></div>
+  <div><img src="flags/language/bho.svg" width="96"><p>Bhojpuri (<code>bho</code>)</p></div>
   <div><img src="flags/language/bi.svg" width="96"><p>Bislama (<code>bi</code>)</p></div>
+  <div><img src="flags/language/bik.svg" width="96"><p>Bikol (<code>bik</code>)</p></div>
   <div><img src="flags/language/bm.svg" width="96"><p>Bambara (<code>bm</code>)</p></div>
   <div><img src="flags/language/bn.svg" width="96"><p>Bengali (<code>bn</code>)</p></div>
   <div><img src="flags/language/bo.svg" width="96"><p>Tibetan (<code>bo</code>)</p></div>
   <div><img src="flags/language/br.svg" width="96"><p>Breton (<code>br</code>)</p></div>
   <div><img src="flags/language/bs.svg" width="96"><p>Bosnian (<code>bs</code>)</p></div>
+  <div><img src="flags/language/bua.svg" width="96"><p>Buryat (<code>bua</code>)</p></div>
   <div><img src="flags/language/ca.svg" width="96"><p>Catalan (<code>ca</code>)</p></div>
   <div><img src="flags/language/ce.svg" width="96"><p>Chechen (<code>ce</code>)</p></div>
   <div><img src="flags/language/ceb.svg" width="96"><p>Cebuano (<code>ceb</code>)</p></div>
+  <div><img src="flags/language/cgg.svg" width="96"><p>Kiga (<code>cgg</code>)</p></div>
   <div><img src="flags/language/ch.svg" width="96"><p>Chamorro (<code>ch</code>)</p></div>
   <div><img src="flags/language/chm.svg" width="96"><p>Mari (<code>chm</code>)</p></div>
   <div><img src="flags/language/ckb.svg" width="96"><p>Sorani Kurdish (<code>ckb</code>)</p></div>
   <div><img src="flags/language/co.svg" width="96"><p>Corsican (<code>co</code>)</p></div>
+  <div><img src="flags/language/crh.svg" width="96"><p>Crimean Tatar (<code>crh</code>)</p></div>
+  <div><img src="flags/language/crs.svg" width="96"><p>Seychellois Creole (<code>crs</code>)</p></div>
   <div><img src="flags/language/cs.svg" width="96"><p>Czech (<code>cs</code>)</p></div>
+  <div><img src="flags/language/csb.svg" width="96"><p>Kashubian (<code>csb</code>)</p></div>
   <div><img src="flags/language/cv.svg" width="96"><p>Chuvash (<code>cv</code>)</p></div>
   <div><img src="flags/language/cy.svg" width="96"><p>Welsh (<code>cy</code>)</p></div>
   <div><img src="flags/language/da.svg" width="96"><p>Danish (<code>da</code>)</p></div>
   <div><img src="flags/language/de.svg" width="96"><p>German (<code>de</code>)</p></div>
+  <div><img src="flags/language/din.svg" width="96"><p>Dinka (<code>din</code>)</p></div>
+  <div><img src="flags/language/doi.svg" width="96"><p>Dogri (<code>doi</code>)</p></div>
+  <div><img src="flags/language/dsb.svg" width="96"><p>Lower Sorbian (<code>dsb</code>)</p></div>
   <div><img src="flags/language/dv.svg" width="96"><p>Dhivehi (<code>dv</code>)</p></div>
   <div><img src="flags/language/dz.svg" width="96"><p>Dzongkha (<code>dz</code>)</p></div>
   <div><img src="flags/language/ee.svg" width="96"><p>Ewe (<code>ee</code>)</p></div>
@@ -522,45 +557,63 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/fj.svg" width="96"><p>Fijian (<code>fj</code>)</p></div>
   <div><img src="flags/language/fo.svg" width="96"><p>Faroese (<code>fo</code>)</p></div>
   <div><img src="flags/language/fr.svg" width="96"><p>French (<code>fr</code>)</p></div>
+  <div><img src="flags/language/fr-ca.svg" width="96"><p>French (Canada) (<code>fr-ca</code>)</p></div>
+  <div><img src="flags/language/fur.svg" width="96"><p>Friulian (<code>fur</code>)</p></div>
   <div><img src="flags/language/fy.svg" width="96"><p>Western Frisian (<code>fy</code>)</p></div>
   <div><img src="flags/language/ga.svg" width="96"><p>Irish (<code>ga</code>)</p></div>
+  <div><img src="flags/language/gaa.svg" width="96"><p>Ga (<code>gaa</code>)</p></div>
+  <div><img src="flags/language/gag.svg" width="96"><p>Gagauz (<code>gag</code>)</p></div>
   <div><img src="flags/language/gd.svg" width="96"><p>Scottish Gaelic (<code>gd</code>)</p></div>
   <div><img src="flags/language/gl.svg" width="96"><p>Galician (<code>gl</code>)</p></div>
   <div><img src="flags/language/gn.svg" width="96"><p>Guarani (<code>gn</code>)</p></div>
+  <div><img src="flags/language/gom.svg" width="96"><p>Konkani (<code>gom</code>)</p></div>
   <div><img src="flags/language/gu.svg" width="96"><p>Gujarati (<code>gu</code>)</p></div>
   <div><img src="flags/language/gv.svg" width="96"><p>Manx (<code>gv</code>)</p></div>
   <div><img src="flags/language/ha.svg" width="96"><p>Hausa (<code>ha</code>)</p></div>
   <div><img src="flags/language/haw.svg" width="96"><p>Hawaiian (<code>haw</code>)</p></div>
   <div><img src="flags/language/he.svg" width="96"><p>Hebrew (<code>he</code>)</p></div>
   <div><img src="flags/language/hi.svg" width="96"><p>Hindi (<code>hi</code>)</p></div>
+  <div><img src="flags/language/hil.svg" width="96"><p>Hiligaynon (<code>hil</code>)</p></div>
   <div><img src="flags/language/hmn.svg" width="96"><p>Hmong (<code>hmn</code>)</p></div>
   <div><img src="flags/language/ho.svg" width="96"><p>Hiri Motu (<code>ho</code>)</p></div>
   <div><img src="flags/language/hr.svg" width="96"><p>Croatian (<code>hr</code>)</p></div>
+  <div><img src="flags/language/hsb.svg" width="96"><p>Upper Sorbian (<code>hsb</code>)</p></div>
   <div><img src="flags/language/ht.svg" width="96"><p>Haitian Creole (<code>ht</code>)</p></div>
   <div><img src="flags/language/hu.svg" width="96"><p>Hungarian (<code>hu</code>)</p></div>
   <div><img src="flags/language/hy.svg" width="96"><p>Armenian (<code>hy</code>)</p></div>
+  <div><img src="flags/language/hz.svg" width="96"><p>Herero (<code>hz</code>)</p></div>
   <div><img src="flags/language/ia.svg" width="96"><p>Interlingua (<code>ia</code>)</p></div>
   <div><img src="flags/language/id.svg" width="96"><p>Indonesian (<code>id</code>)</p></div>
   <div><img src="flags/language/ie.svg" width="96"><p>Interlingue (<code>ie</code>)</p></div>
   <div><img src="flags/language/ig.svg" width="96"><p>Igbo (<code>ig</code>)</p></div>
+  <div><img src="flags/language/ik.svg" width="96"><p>Inupiaq (<code>ik</code>)</p></div>
   <div><img src="flags/language/ilo.svg" width="96"><p>Ilocano (<code>ilo</code>)</p></div>
+  <div><img src="flags/language/inh.svg" width="96"><p>Ingush (<code>inh</code>)</p></div>
   <div><img src="flags/language/interslavic.svg" width="96"><p>Interslavic</p></div>
   <div><img src="flags/language/io.svg" width="96"><p>Ido (<code>io</code>)</p></div>
   <div><img src="flags/language/is.svg" width="96"><p>Icelandic (<code>is</code>)</p></div>
   <div><img src="flags/language/it.svg" width="96"><p>Italian (<code>it</code>)</p></div>
+  <div><img src="flags/language/iu.svg" width="96"><p>Inuktitut (<code>iu</code>)</p></div>
   <div><img src="flags/language/ja.svg" width="96"><p>Japanese (<code>ja</code>)</p></div>
+  <div><img src="flags/language/jbo.svg" width="96"><p>Lojban (<code>jbo</code>)</p></div>
   <div><img src="flags/language/jv.svg" width="96"><p>Javanese (<code>jv</code>)</p></div>
   <div><img src="flags/language/ka.svg" width="96"><p>Georgian (<code>ka</code>)</p></div>
+  <div><img src="flags/language/kab.svg" width="96"><p>Kabyle (<code>kab</code>)</p></div>
+  <div><img src="flags/language/kbd.svg" width="96"><p>Kabardian (<code>kbd</code>)</p></div>
   <div><img src="flags/language/kg.svg" width="96"><p>Kongo (<code>kg</code>)</p></div>
   <div><img src="flags/language/ki.svg" width="96"><p>Kikuyu (<code>ki</code>)</p></div>
+  <div><img src="flags/language/kj.svg" width="96"><p>Kuanyama (<code>kj</code>)</p></div>
   <div><img src="flags/language/kk.svg" width="96"><p>Kazakh (<code>kk</code>)</p></div>
   <div><img src="flags/language/kl.svg" width="96"><p>Greenlandic (<code>kl</code>)</p></div>
   <div><img src="flags/language/km.svg" width="96"><p>Khmer (<code>km</code>)</p></div>
   <div><img src="flags/language/kn.svg" width="96"><p>Kannada (<code>kn</code>)</p></div>
   <div><img src="flags/language/ko.svg" width="96"><p>Korean (<code>ko</code>)</p></div>
   <div><img src="flags/language/kr.svg" width="96"><p>Kanuri (<code>kr</code>)</p></div>
+  <div><img src="flags/language/krc.svg" width="96"><p>Karachay-Balkar (<code>krc</code>)</p></div>
   <div><img src="flags/language/kri.svg" width="96"><p>Krio (<code>kri</code>)</p></div>
+  <div><img src="flags/language/krl.svg" width="96"><p>Karelian (<code>krl</code>)</p></div>
   <div><img src="flags/language/ks.svg" width="96"><p>Kashmiri (<code>ks</code>)</p></div>
+  <div><img src="flags/language/ktu.svg" width="96"><p>Kituba (<code>ktu</code>)</p></div>
   <div><img src="flags/language/ku.svg" width="96"><p>Kurdish (<code>ku</code>)</p></div>
   <div><img src="flags/language/kv.svg" width="96"><p>Komi (<code>kv</code>)</p></div>
   <div><img src="flags/language/kw.svg" width="96"><p>Cornish (<code>kw</code>)</p></div>
@@ -568,12 +621,20 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/la.svg" width="96"><p>Latin (<code>la</code>)</p></div>
   <div><img src="flags/language/lb.svg" width="96"><p>Luxembourgish (<code>lb</code>)</p></div>
   <div><img src="flags/language/lg.svg" width="96"><p>Ganda (<code>lg</code>)</p></div>
+  <div><img src="flags/language/li.svg" width="96"><p>Limburgish (<code>li</code>)</p></div>
+  <div><img src="flags/language/lij.svg" width="96"><p>Ligurian (<code>lij</code>)</p></div>
+  <div><img src="flags/language/lmo.svg" width="96"><p>Lombard (<code>lmo</code>)</p></div>
   <div><img src="flags/language/ln.svg" width="96"><p>Lingala (<code>ln</code>)</p></div>
   <div><img src="flags/language/lo.svg" width="96"><p>Lao (<code>lo</code>)</p></div>
   <div><img src="flags/language/lt.svg" width="96"><p>Lithuanian (<code>lt</code>)</p></div>
+  <div><img src="flags/language/ltg.svg" width="96"><p>Latgalian (<code>ltg</code>)</p></div>
   <div><img src="flags/language/lu.svg" width="96"><p>Luba-Katanga (<code>lu</code>)</p></div>
+  <div><img src="flags/language/luo.svg" width="96"><p>Luo (<code>luo</code>)</p></div>
   <div><img src="flags/language/lus.svg" width="96"><p>Mizo (<code>lus</code>)</p></div>
   <div><img src="flags/language/lv.svg" width="96"><p>Latvian (<code>lv</code>)</p></div>
+  <div><img src="flags/language/mai.svg" width="96"><p>Maithili (<code>mai</code>)</p></div>
+  <div><img src="flags/language/mdf.svg" width="96"><p>Moksha (<code>mdf</code>)</p></div>
+  <div><img src="flags/language/mfe.svg" width="96"><p>Mauritian Creole (<code>mfe</code>)</p></div>
   <div><img src="flags/language/mg.svg" width="96"><p>Malagasy (<code>mg</code>)</p></div>
   <div><img src="flags/language/mh.svg" width="96"><p>Marshallese (<code>mh</code>)</p></div>
   <div><img src="flags/language/mi.svg" width="96"><p>Māori (<code>mi</code>)</p></div>
@@ -586,15 +647,22 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/ms.svg" width="96"><p>Malay (<code>ms</code>)</p></div>
   <div><img src="flags/language/mt.svg" width="96"><p>Maltese (<code>mt</code>)</p></div>
   <div><img src="flags/language/my.svg" width="96"><p>Burmese (<code>my</code>)</p></div>
+  <div><img src="flags/language/myv.svg" width="96"><p>Erzya (<code>myv</code>)</p></div>
   <div><img src="flags/language/na.svg" width="96"><p>Nauru (<code>na</code>)</p></div>
+  <div><img src="flags/language/nap.svg" width="96"><p>Neapolitan (<code>nap</code>)</p></div>
   <div><img src="flags/language/nb.svg" width="96"><p>Norwegian Bokmål (<code>nb</code>)</p></div>
   <div><img src="flags/language/nd.svg" width="96"><p>Northern Ndebele (<code>nd</code>)</p></div>
   <div><img src="flags/language/ne.svg" width="96"><p>Nepali (<code>ne</code>)</p></div>
+  <div><img src="flags/language/new.svg" width="96"><p>Newari (<code>new</code>)</p></div>
+  <div><img src="flags/language/ng.svg" width="96"><p>Ndonga (<code>ng</code>)</p></div>
   <div><img src="flags/language/nl.svg" width="96"><p>Dutch (<code>nl</code>)</p></div>
   <div><img src="flags/language/nn.svg" width="96"><p>Norwegian Nynorsk (<code>nn</code>)</p></div>
   <div><img src="flags/language/no.svg" width="96"><p>Norwegian (<code>no</code>)</p></div>
   <div><img src="flags/language/non.svg" width="96"><p>Old Norse (<code>non</code>)</p></div>
   <div><img src="flags/language/nr.svg" width="96"><p>Southern Ndebele (<code>nr</code>)</p></div>
+  <div><img src="flags/language/nso.svg" width="96"><p>Northern Sotho (<code>nso</code>)</p></div>
+  <div><img src="flags/language/nus.svg" width="96"><p>Nuer (<code>nus</code>)</p></div>
+  <div><img src="flags/language/nv.svg" width="96"><p>Navajo (<code>nv</code>)</p></div>
   <div><img src="flags/language/ny.svg" width="96"><p>Chichewa (<code>ny</code>)</p></div>
   <div><img src="flags/language/oc.svg" width="96"><p>Occitan (<code>oc</code>)</p></div>
   <div><img src="flags/language/om.svg" width="96"><p>Oromo (<code>om</code>)</p></div>
@@ -602,6 +670,8 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/os.svg" width="96"><p>Ossetian (<code>os</code>)</p></div>
   <div><img src="flags/language/oto.svg" width="96"><p>Otomi (<code>oto</code>)</p></div>
   <div><img src="flags/language/pa.svg" width="96"><p>Punjabi (<code>pa</code>)</p></div>
+  <div><img src="flags/language/pag.svg" width="96"><p>Pangasinan (<code>pag</code>)</p></div>
+  <div><img src="flags/language/pam.svg" width="96"><p>Kapampangan (<code>pam</code>)</p></div>
   <div><img src="flags/language/pap.svg" width="96"><p>Papiamento (<code>pap</code>)</p></div>
   <div><img src="flags/language/pl.svg" width="96"><p>Polish (<code>pl</code>)</p></div>
   <div><img src="flags/language/pms.svg" width="96"><p>Piedmontese (<code>pms</code>)</p></div>
@@ -609,19 +679,29 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/pt.svg" width="96"><p>Portuguese (<code>pt</code>)</p></div>
   <div><img src="flags/language/pt-br.svg" width="96"><p>Portuguese (Brazil) (<code>pt-br</code>)</p></div>
   <div><img src="flags/language/qu.svg" width="96"><p>Quechua (<code>qu</code>)</p></div>
+  <div><img src="flags/language/rif.svg" width="96"><p>Tarifit (<code>rif</code>)</p></div>
   <div><img src="flags/language/rm.svg" width="96"><p>Romansh (<code>rm</code>)</p></div>
   <div><img src="flags/language/rn.svg" width="96"><p>Rundi (<code>rn</code>)</p></div>
   <div><img src="flags/language/ro.svg" width="96"><p>Romanian (<code>ro</code>)</p></div>
+  <div><img src="flags/language/rom.svg" width="96"><p>Romani (<code>rom</code>)</p></div>
   <div><img src="flags/language/ru.svg" width="96"><p>Russian (<code>ru</code>)</p></div>
   <div><img src="flags/language/rw.svg" width="96"><p>Kinyarwanda (<code>rw</code>)</p></div>
+  <div><img src="flags/language/sa.svg" width="96"><p>Sanskrit (<code>sa</code>)</p></div>
   <div><img src="flags/language/sc.svg" width="96"><p>Sardinian (<code>sc</code>)</p></div>
+  <div><img src="flags/language/scn.svg" width="96"><p>Sicilian (<code>scn</code>)</p></div>
   <div><img src="flags/language/sd.svg" width="96"><p>Sindhi (<code>sd</code>)</p></div>
   <div><img src="flags/language/se.svg" width="96"><p>Northern Sami (<code>se</code>)</p></div>
   <div><img src="flags/language/sg.svg" width="96"><p>Sango (<code>sg</code>)</p></div>
+  <div><img src="flags/language/shi.svg" width="96"><p>Tachelhit (<code>shi</code>)</p></div>
+  <div><img src="flags/language/shn.svg" width="96"><p>Shan (<code>shn</code>)</p></div>
   <div><img src="flags/language/si.svg" width="96"><p>Sinhala (<code>si</code>)</p></div>
   <div><img src="flags/language/sk.svg" width="96"><p>Slovak (<code>sk</code>)</p></div>
   <div><img src="flags/language/sl.svg" width="96"><p>Slovenian (<code>sl</code>)</p></div>
   <div><img src="flags/language/sm.svg" width="96"><p>Samoan (<code>sm</code>)</p></div>
+  <div><img src="flags/language/sma.svg" width="96"><p>Southern Sami (<code>sma</code>)</p></div>
+  <div><img src="flags/language/smj.svg" width="96"><p>Lule Sami (<code>smj</code>)</p></div>
+  <div><img src="flags/language/smn.svg" width="96"><p>Inari Sami (<code>smn</code>)</p></div>
+  <div><img src="flags/language/sms.svg" width="96"><p>Skolt Sami (<code>sms</code>)</p></div>
   <div><img src="flags/language/sn.svg" width="96"><p>Shona (<code>sn</code>)</p></div>
   <div><img src="flags/language/so.svg" width="96"><p>Somali (<code>so</code>)</p></div>
   <div><img src="flags/language/sq.svg" width="96"><p>Albanian (<code>sq</code>)</p></div>
@@ -631,8 +711,10 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/su.svg" width="96"><p>Sundanese (<code>su</code>)</p></div>
   <div><img src="flags/language/sv.svg" width="96"><p>Swedish (<code>sv</code>)</p></div>
   <div><img src="flags/language/sw.svg" width="96"><p>Swahili (<code>sw</code>)</p></div>
+  <div><img src="flags/language/szl.svg" width="96"><p>Silesian (<code>szl</code>)</p></div>
   <div><img src="flags/language/ta.svg" width="96"><p>Tamil (<code>ta</code>)</p></div>
   <div><img src="flags/language/te.svg" width="96"><p>Telugu (<code>te</code>)</p></div>
+  <div><img src="flags/language/tet.svg" width="96"><p>Tetum (<code>tet</code>)</p></div>
   <div><img src="flags/language/tg.svg" width="96"><p>Tajik (<code>tg</code>)</p></div>
   <div><img src="flags/language/th.svg" width="96"><p>Thai (<code>th</code>)</p></div>
   <div><img src="flags/language/ti.svg" width="96"><p>Tigrinya (<code>ti</code>)</p></div>
@@ -640,23 +722,36 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/tl.svg" width="96"><p>Tagalog (<code>tl</code>)</p></div>
   <div><img src="flags/language/tn.svg" width="96"><p>Tswana (<code>tn</code>)</p></div>
   <div><img src="flags/language/to.svg" width="96"><p>Tongan (<code>to</code>)</p></div>
+  <div><img src="flags/language/tpi.svg" width="96"><p>Tok Pisin (<code>tpi</code>)</p></div>
   <div><img src="flags/language/tr.svg" width="96"><p>Turkish (<code>tr</code>)</p></div>
   <div><img src="flags/language/translingual.svg" width="96"><p>Translingual</p></div>
+  <div><img src="flags/language/ts.svg" width="96"><p>Tsonga (<code>ts</code>)</p></div>
   <div><img src="flags/language/tt.svg" width="96"><p>Tatar (<code>tt</code>)</p></div>
+  <div><img src="flags/language/tw.svg" width="96"><p>Twi (<code>tw</code>)</p></div>
   <div><img src="flags/language/ty.svg" width="96"><p>Tahitian (<code>ty</code>)</p></div>
+  <div><img src="flags/language/tyv.svg" width="96"><p>Tuvan (<code>tyv</code>)</p></div>
+  <div><img src="flags/language/tzm.svg" width="96"><p>Central Atlas Tamazight (<code>tzm</code>)</p></div>
   <div><img src="flags/language/udm.svg" width="96"><p>Udmurt (<code>udm</code>)</p></div>
   <div><img src="flags/language/ug.svg" width="96"><p>Uyghur (<code>ug</code>)</p></div>
   <div><img src="flags/language/uk.svg" width="96"><p>Ukrainian (<code>uk</code>)</p></div>
   <div><img src="flags/language/ur.svg" width="96"><p>Urdu (<code>ur</code>)</p></div>
   <div><img src="flags/language/uz.svg" width="96"><p>Uzbek (<code>uz</code>)</p></div>
+  <div><img src="flags/language/ve.svg" width="96"><p>Venda (<code>ve</code>)</p></div>
+  <div><img src="flags/language/vec.svg" width="96"><p>Venetian (<code>vec</code>)</p></div>
   <div><img src="flags/language/vi.svg" width="96"><p>Vietnamese (<code>vi</code>)</p></div>
   <div><img src="flags/language/vo.svg" width="96"><p>Volapük (<code>vo</code>)</p></div>
+  <div><img src="flags/language/war.svg" width="96"><p>Waray (<code>war</code>)</p></div>
+  <div><img src="flags/language/wo.svg" width="96"><p>Wolof (<code>wo</code>)</p></div>
+  <div><img src="flags/language/xal.svg" width="96"><p>Kalmyk (<code>xal</code>)</p></div>
   <div><img src="flags/language/xh.svg" width="96"><p>Xhosa (<code>xh</code>)</p></div>
   <div><img src="flags/language/xx.svg" width="96"><p>&lt;Placeholder&gt; (<code>xx</code>)</p></div>
   <div><img src="flags/language/yi.svg" width="96"><p>Yiddish (<code>yi</code>)</p></div>
   <div><img src="flags/language/yo.svg" width="96"><p>Yoruba (<code>yo</code>)</p></div>
   <div><img src="flags/language/yua.svg" width="96"><p>Yucatec Maya (<code>yua</code>)</p></div>
+  <div><img src="flags/language/yue.svg" width="96"><p>Cantonese (<code>yue</code>)</p></div>
+  <div><img src="flags/language/zgh.svg" width="96"><p>Standard Moroccan Tamazight (<code>zgh</code>)</p></div>
   <div><img src="flags/language/zh.svg" width="96"><p>Chinese (<code>zh</code>)</p></div>
+  <div><img src="flags/language/zh-hant.svg" width="96"><p>Chinese (Traditional) (<code>zh-hant</code>)</p></div>
   <div><img src="flags/language/zu.svg" width="96"><p>Zulu (<code>zu</code>)</p></div>
 </div>
 
