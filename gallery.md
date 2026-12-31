@@ -155,6 +155,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/fo.svg" width="96"/><p>Faroe Islands (<code>fo</code>)</p></div>
   <div><img src="flags/fr.svg" width="96"/><p>France (<code>fr</code>)</p></div>
   <div><img src="flags/fr-20r.svg" width="96"/><p>Corsica (<code>fr-20r</code>)</p></div>
+  <div><img src="flags/fr-6ae.svg" width="96"/><p>Alsace (<code>fr-6ae</code>)</p></div>
   <div><img src="flags/fr-bre.svg" width="96"/><p>Brittany (<code>fr-bre</code>)</p></div>
   <div><img src="flags/fr-cp.svg" width="96"/><p>Clipperton Island (<code>fr-cp</code>)</p></div>
   <div><img src="flags/fr-nor.svg" width="96"/><p>Normandy (<code>fr-nor</code>)</p></div>
