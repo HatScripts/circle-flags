@@ -561,7 +561,9 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/fj.svg" width="96"><p>Fijian (<code>fj</code>)</p></div>
   <div><img src="flags/language/fo.svg" width="96"><p>Faroese (<code>fo</code>)</p></div>
   <div><img src="flags/language/fr.svg" width="96"><p>French (<code>fr</code>)</p></div>
+  <div><img src="flags/language/fr-be.svg" width="96"><p>French (Belgium) (<code>fr-be</code>)</p></div>
   <div><img src="flags/language/fr-ca.svg" width="96"><p>French (Canada) (<code>fr-ca</code>)</p></div>
+  <div><img src="flags/language/fr-ch.svg" width="96"><p>French (Switzerland) (<code>fr-ch</code>)</p></div>
   <div><img src="flags/language/fur.svg" width="96"><p>Friulian (<code>fur</code>)</p></div>
   <div><img src="flags/language/fy.svg" width="96"><p>Western Frisian (<code>fy</code>)</p></div>
   <div><img src="flags/language/ga.svg" width="96"><p>Irish (<code>ga</code>)</p></div>
