@@ -213,6 +213,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/iq.svg" width="96"/><p>Iraq (<code>iq</code>)</p></div>
   <div><img src="flags/iq-kr.svg" width="96"/><p>Kurdistan (<code>iq-kr</code>)</p></div>
   <div><img src="flags/ir.svg" width="96"/><p>Iran (<code>ir</code>)</p></div>
+  <div><img src="flags/ir-historical.svg" width="96"/><p>Iran (historical)</p></div>
   <div><img src="flags/is.svg" width="96"/><p>Iceland (<code>is</code>)</p></div>
   <div><img src="flags/it.svg" width="96"/><p>Italy (<code>it</code>)</p></div>
   <div><img src="flags/it-21.svg" width="96"/><p>Piedmont (<code>it-21</code>)</p></div>
