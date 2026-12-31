@@ -525,6 +525,8 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/cy.svg" width="96"><p>Welsh (<code>cy</code>)</p></div>
   <div><img src="flags/language/da.svg" width="96"><p>Danish (<code>da</code>)</p></div>
   <div><img src="flags/language/de.svg" width="96"><p>German (<code>de</code>)</p></div>
+  <div><img src="flags/language/de-at.svg" width="96"><p>German (Austria) (<code>de-at</code>)</p></div>
+  <div><img src="flags/language/de-ch.svg" width="96"><p>German (Switzerland) (<code>de-ch</code>)</p></div>
   <div><img src="flags/language/din.svg" width="96"><p>Dinka (<code>din</code>)</p></div>
   <div><img src="flags/language/doi.svg" width="96"><p>Dogri (<code>doi</code>)</p></div>
   <div><img src="flags/language/dsb.svg" width="96"><p>Lower Sorbian (<code>dsb</code>)</p></div>
@@ -550,6 +552,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/eo.svg" width="96"><p>Esperanto (<code>eo</code>)</p></div>
   <div><img src="flags/language/es.svg" width="96"><p>Spanish (<code>es</code>)</p></div>
   <div><img src="flags/language/es-mx.svg" width="96"><p>Spanish (Mexico) (<code>es-mx</code>)</p></div>
+  <div><img src="flags/language/es-us.svg" width="96"><p>Spanish (United States) (<code>es-us</code>)</p></div>
   <div><img src="flags/language/et.svg" width="96"><p>Estonian (<code>et</code>)</p></div>
   <div><img src="flags/language/eu.svg" width="96"><p>Basque (<code>eu</code>)</p></div>
   <div><img src="flags/language/fa.svg" width="96"><p>Persian (<code>fa</code>)</p></div>
@@ -558,7 +561,9 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/fj.svg" width="96"><p>Fijian (<code>fj</code>)</p></div>
   <div><img src="flags/language/fo.svg" width="96"><p>Faroese (<code>fo</code>)</p></div>
   <div><img src="flags/language/fr.svg" width="96"><p>French (<code>fr</code>)</p></div>
+  <div><img src="flags/language/fr-be.svg" width="96"><p>French (Belgium) (<code>fr-be</code>)</p></div>
   <div><img src="flags/language/fr-ca.svg" width="96"><p>French (Canada) (<code>fr-ca</code>)</p></div>
+  <div><img src="flags/language/fr-ch.svg" width="96"><p>French (Switzerland) (<code>fr-ch</code>)</p></div>
   <div><img src="flags/language/fur.svg" width="96"><p>Friulian (<code>fur</code>)</p></div>
   <div><img src="flags/language/fy.svg" width="96"><p>Western Frisian (<code>fy</code>)</p></div>
   <div><img src="flags/language/ga.svg" width="96"><p>Irish (<code>ga</code>)</p></div>
@@ -594,6 +599,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/io.svg" width="96"><p>Ido (<code>io</code>)</p></div>
   <div><img src="flags/language/is.svg" width="96"><p>Icelandic (<code>is</code>)</p></div>
   <div><img src="flags/language/it.svg" width="96"><p>Italian (<code>it</code>)</p></div>
+  <div><img src="flags/language/it-ch.svg" width="96"><p>Italian (Switzerland) (<code>it-ch</code>)</p></div>
   <div><img src="flags/language/iu.svg" width="96"><p>Inuktitut (<code>iu</code>)</p></div>
   <div><img src="flags/language/ja.svg" width="96"><p>Japanese (<code>ja</code>)</p></div>
   <div><img src="flags/language/jbo.svg" width="96"><p>Lojban (<code>jbo</code>)</p></div>
@@ -657,6 +663,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/new.svg" width="96"><p>Newari (<code>new</code>)</p></div>
   <div><img src="flags/language/ng.svg" width="96"><p>Ndonga (<code>ng</code>)</p></div>
   <div><img src="flags/language/nl.svg" width="96"><p>Dutch (<code>nl</code>)</p></div>
+  <div><img src="flags/language/nl-be.svg" width="96"><p>Dutch (Belgium) (<code>nl-be</code>)</p></div>
   <div><img src="flags/language/nn.svg" width="96"><p>Norwegian Nynorsk (<code>nn</code>)</p></div>
   <div><img src="flags/language/no.svg" width="96"><p>Norwegian (<code>no</code>)</p></div>
   <div><img src="flags/language/non.svg" width="96"><p>Old Norse (<code>non</code>)</p></div>
