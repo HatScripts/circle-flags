@@ -41,11 +41,19 @@ If you're using [SolidJS](https://www.solidjs.com/), you may want to try the [so
 
 ### NPM
 
-If you want to install this package as a dependency, you can install it from this GitHub repository:
+If you want to install the flags as a dependency, you can use the community-maintained [circle-flags](https://www.npmjs.com/package/circle-flags) package:
 
 ```sh
-npm install --save https://github.com/HatScripts/circle-flags
+npm install circle-flags
 ```
+
+New flags are included after its next release. To get the latest flags, you can install from this GitHub repository instead:
+
+```sh
+npm install https://github.com/HatScripts/circle-flags
+```
+
+Note that npm skips symbolic links when installing from GitHub, so aliases such as `bv.svg` (a link to `no.svg`) will be missing. Use the file they link to instead.
 
 ### 📜 Userscripts
 
