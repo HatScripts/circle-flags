@@ -596,6 +596,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/io.svg" width="96"><p>Ido (<code>io</code>)</p></div>
   <div><img src="flags/language/is.svg" width="96"><p>Icelandic (<code>is</code>)</p></div>
   <div><img src="flags/language/it.svg" width="96"><p>Italian (<code>it</code>)</p></div>
+  <div><img src="flags/language/it-ch.svg" width="96"><p>Italian (Switzerland) (<code>it-ch</code>)</p></div>
   <div><img src="flags/language/iu.svg" width="96"><p>Inuktitut (<code>iu</code>)</p></div>
   <div><img src="flags/language/ja.svg" width="96"><p>Japanese (<code>ja</code>)</p></div>
   <div><img src="flags/language/jbo.svg" width="96"><p>Lojban (<code>jbo</code>)</p></div>
