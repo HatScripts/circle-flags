@@ -1,0 +1,99 @@
+/*!
+ * circle-flags (https://github.com/HatScripts/circle-flags)
+ * Licensed under MIT (https://github.com/HatScripts/circle-flags/blob/gh-pages/LICENSE.md)
+ */
+
+$circle-flags-other-font: "circle-flags-other" !default;
+$circle-flags-other-font-dir: "./fonts" !default;
+$circle-flags-other-font-file: "#{$circle-flags-other-font-dir}/#{$circle-flags-other-font}" !default;
+$circle-flags-other-font-hash: "328e16254f937c814ae96d0c159b7e73" !default;
+$circle-flags-other-font-src: url("#{$circle-flags-other-font-file}.woff2?#{$circle-flags-other-font-hash}") format("woff2"),
+                           url("#{$circle-flags-other-font-file}.woff?#{$circle-flags-other-font-hash}") format("woff") !default;
+
+@font-face {
+  font-display: block;
+  font-family: $circle-flags-other-font;
+  src: $circle-flags-other-font-src;
+}
+
+.circle-flag::before,
+[class^="circle-flag-"]::before,
+[class*=" circle-flag-"]::before {
+  display: inline-block;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+$circle-flags-other-map: (
+  "af-emirate": "\f104",
+  "amazigh": "\f10a",
+  "aq-true_south": "\f10d",
+  "artsakh": "\f110",
+  "au-aboriginal": "\f113",
+  "au-torres_strait_islands": "\f11a",
+  "by-historical": "\f137",
+  "crimean_tatar": "\f150",
+  "east_african_federation": "\f15f",
+  "es-variant": "\f170",
+  "european_union": "\f180",
+  "ewe": "\f181",
+  "gagauz": "\f18d",
+  "guarani": "\f1a5",
+  "hausa": "\f1a8",
+  "hmong": "\f1ab",
+  "kanuri": "\f1de",
+  "kashubian": "\f1df",
+  "kikuyu": "\f1e4",
+  "kongo": "\f1e7",
+  "latgale": "\f302",
+  "malayali": "\f30e",
+  "maori": "\f30f",
+  "mq-old": "\f31c",
+  "mt-civil_ensign": "\f320",
+  "navajo": "\f329",
+  "northern_cyprus": "\f333",
+  "occitania": "\f338",
+  "other-checkered": "\f33a",
+  "other-chequered": "\f33b",
+  "other-earth": "\f33c",
+  "other-jolly_roger": "\f33d",
+  "other-klingon": "\f33e",
+  "other-lgbt": "\f341",
+  "other-lgbt-progress": "\f33f",
+  "other-lgbt-transgender": "\f340",
+  "other-mars": "\f342",
+  "other-nato": "\f343",
+  "other-olympics": "\f344",
+  "other-pirate": "\f345",
+  "other-un": "\f346",
+  "other-united_nations": "\f347",
+  "otomi": "\f348",
+  "quechua": "\f35c",
+  "romani": "\f35f",
+  "ru-dpr": "\f367",
+  "ru-lpr": "\f36e",
+  "sami": "\f376",
+  "sealand": "\f37b",
+  "silesian": "\f382",
+  "somaliland": "\f389",
+  "sorbian": "\f38a",
+  "south_ossetia": "\f38b",
+  "soviet_union": "\f38c",
+  "transnistria": "\f3a2",
+  "ua-bpr": "\f3a8",
+  "ua-kpr": "\f3a9",
+  "us-betsy_ross": "\f3b4",
+  "us-confederate_battle": "\f3b7",
+  "wiphala": "\f3db",
+  "yorubaland": "\f3e0",
+);
+
+@each $flag, $codepoint in $circle-flags-other-map {
+  .circle-flag-#{$flag}::before { content: $codepoint; font-family: $circle-flags-other-font !important; }
+}

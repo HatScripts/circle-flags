@@ -27,6 +27,77 @@ For example, the following code:
 
 To view all the available flags, check [the gallery](https://hatscripts.github.io/circle-flags/gallery).
 
+### jsDelivr
+
+All flags are also available on the [jsDelivr](https://www.jsdelivr.com/package/npm/circle-flags) CDN, through the [circle-flags](https://www.npmjs.com/package/circle-flags) npm package:
+
+```text
+https://cdn.jsdelivr.net/npm/circle-flags/flags/xx.svg
+```
+
+Flags added after the latest npm release are not there yet. Avoid jsDelivr's `/gh/` URLs for SVG files: many flags in this repository are symlinks (`uk.svg`, most of `language/`), and jsDelivr serves those as text instead of an image.
+
+### Web font
+
+A page that shows many flags, such as a language menu or a country picker, can load them all with one request by using the web font:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/HatScripts/circle-flags@gh-pages/font/circle-flags.min.css">
+
+<span class="circle-flag circle-flag-br" role="img" aria-label="Brazil"></span>
+<span class="circle-flag circle-flag-language-en" aria-hidden="true"></span> English
+```
+
+If you [installed the package with npm](#npm), import the stylesheet instead:
+
+```js
+import 'circle-flags/font/circle-flags.css'
+```
+
+The class is the path of the SVG file with `/` replaced by `-`: `flags/br.svg` is `circle-flag-br`, and `flags/language/en.svg` is `circle-flag-language-en`. The size of a flag is its `font-size`.
+
+It also works inside [Bootstrap](https://getbootstrap.com) and [Tailwind CSS](https://tailwindcss.com) components, where their font size classes set the size of the flag:
+
+```html
+<!-- Bootstrap 5 -->
+<button class="dropdown-item d-flex align-items-center gap-2" type="button">
+  <span class="circle-flag circle-flag-br fs-4 lh-1" aria-hidden="true"></span> Brasil
+</button>
+
+<!-- Bootstrap 6 -->
+<button class="menu-item" type="button">
+  <span class="circle-flag circle-flag-br" aria-hidden="true"></span> Brasil
+</button>
+
+<!-- Tailwind CSS -->
+<button class="flex items-center gap-2" type="button">
+  <span class="circle-flag circle-flag-br text-2xl/none" aria-hidden="true"></span> Brasil
+</button>
+```
+
+If you don't need every flag, load a smaller stylesheet instead:
+
+| Stylesheet | Flags | WOFF2 | WOFF |
+| --- | --- | --- | --- |
+| `circle-flags.css` | All flags | 63 kB | 87 kB |
+| `circle-flags-countries.css` | Two-letter country codes | 31 kB | 40 kB |
+| `circle-flags-languages.css` | `language/` | 33 kB | 43 kB |
+| `circle-flags-subdivisions.css` | States, provinces and regions, such as `us-ca` | 24 kB | 30 kB |
+| `circle-flags-other.css` | Everything else | 12 kB | 14 kB |
+
+Each one also has a minified version (`.min.css`) and a Sass version (`.scss`). Browsers use WOFF2, or WOFF if they don't support it.
+
+Stylesheets can be combined. The browser downloads a font file only when the page uses a flag from it.
+
+To build a font with only the flags you need, clone this repository and run:
+
+```sh
+npm install
+npm run font-custom -- --flags br,us,language/en --out my-font
+```
+
+The font works in Chrome 71+, Edge 79+, Firefox 32+, Opera 58+ and Safari 11+, except Safari 17.0 and 17.1 ([color font support](https://caniuse.com/colr)).
+
 ### React
 
 If you're using [React](https://reactjs.org), you may want to try the [react-circle-flags](https://www.npmjs.com/package/react-circle-flags) package.
@@ -62,6 +133,13 @@ Then run `svgo` to optimize the SVG files:
 
 ```sh
 svgo ./flags --recursive --config=svgo.config.js
+```
+
+Then rebuild the [web font](#web-font), which is generated from the SVG files:
+
+```sh
+npm install
+npm run font
 ```
 
 Then commit the changes, and submit them as a pull request.

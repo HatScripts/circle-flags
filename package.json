@@ -2,6 +2,14 @@
   "name": "circle-flags",
   "version": "1.0.0",
   "description": "A collection of circular SVG country flags.",
+  "scripts": {
+    "font": "npm-run-all font-main font-groups font-min",
+    "font-main": "fantasticon",
+    "font-groups": "node build/build-groups.mjs",
+    "font-min": "cleancss -O1 --format breakWith=lf --batch --batch-suffix .min \"font/*.css\" \"!font/*.min.css\"",
+    "font-custom": "node build/build-groups.mjs",
+    "test": "node build/check-flags.mjs"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HatScripts/circle-flags.git"
@@ -33,5 +41,14 @@
   "bugs": {
     "url": "https://github.com/HatScripts/circle-flags/issues"
   },
-  "homepage": "https://github.com/HatScripts/circle-flags#readme"
+  "homepage": "https://github.com/HatScripts/circle-flags#readme",
+  "devDependencies": {
+    "@twbs/fantasticon": "^3.1.0",
+    "clean-css-cli": "^5.6.3",
+    "npm-run-all2": "^9.0.2",
+    "paper": "^0.17.1"
+  },
+  "style": "font/circle-flags.css",
+  "sass": "font/circle-flags.scss",
+  "types": "font/circle-flags.ts"
 }

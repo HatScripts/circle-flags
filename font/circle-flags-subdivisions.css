@@ -1,0 +1,165 @@
+/*!
+ * circle-flags (https://github.com/HatScripts/circle-flags)
+ * Licensed under MIT (https://github.com/HatScripts/circle-flags/blob/gh-pages/LICENSE.md)
+ */
+
+@font-face {
+  font-display: block;
+  font-family: "circle-flags-subdivisions";
+  src: url("./fonts/circle-flags-subdivisions.woff2?191e1145b356b2a9bfb165eab7a2d8f2") format("woff2"),
+url("./fonts/circle-flags-subdivisions.woff?191e1145b356b2a9bfb165eab7a2d8f2") format("woff");
+}
+
+.circle-flag::before,
+[class^="circle-flag-"]::before,
+[class*=" circle-flag-"]::before {
+  display: inline-block;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.circle-flag-au-act::before { content: "\f114"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-nsw::before { content: "\f115"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-nt::before { content: "\f116"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-qld::before { content: "\f117"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-sa::before { content: "\f118"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-tas::before { content: "\f119"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-vic::before { content: "\f11b"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-au-wa::before { content: "\f11c"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-bq-bo::before { content: "\f12e"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-bq-sa::before { content: "\f12f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-bq-se::before { content: "\f130"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ca-bc::before { content: "\f13a"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ca-nu::before { content: "\f13b"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ca-qc::before { content: "\f13c"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ch-gr::before { content: "\f142"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-cn-hk::before { content: "\f148"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-cn-xj::before { content: "\f149"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-cn-xz::before { content: "\f14a"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-easter_island::before { content: "\f160"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ec-w::before { content: "\f161"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-ar::before { content: "\f167"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-as::before { content: "\f168"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-ce::before { content: "\f169"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-cn::before { content: "\f16a"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-ct::before { content: "\f16b"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-ga::before { content: "\f16c"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-ib::before { content: "\f16d"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-ml::before { content: "\f16e"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-pv::before { content: "\f16f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-es-vc::before { content: "\f171"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-af::before { content: "\f173"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-am::before { content: "\f174"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-be::before { content: "\f175"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-ga::before { content: "\f176"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-ha::before { content: "\f177"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-or::before { content: "\f178"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-si::before { content: "\f179"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-sn::before { content: "\f17a"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-so::before { content: "\f17b"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-sw::before { content: "\f17c"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-et-ti::before { content: "\f17d"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-fr-20r::before { content: "\f187"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-fr-bre::before { content: "\f188"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-fr-cp::before { content: "\f189"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-gb-con::before { content: "\f18e"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-gb-eng::before { content: "\f18f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-gb-nir::before { content: "\f190"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-gb-ork::before { content: "\f191"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-gb-sct::before { content: "\f192"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-gb-wls::before { content: "\f193"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ge-ab::before { content: "\f196"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-id-jb::before { content: "\f1b1"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-id-jt::before { content: "\f1b2"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-as::before { content: "\f1b7"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-gj::before { content: "\f1b8"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-ka::before { content: "\f1b9"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-mn::before { content: "\f1ba"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-mz::before { content: "\f1bb"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-or::before { content: "\f1bc"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-tg::before { content: "\f1bd"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-in-tn::before { content: "\f1be"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-iq-kr::before { content: "\f1c1"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-21::before { content: "\f1c5"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-23::before { content: "\f1c6"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-25::before { content: "\f1c7"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-32::before { content: "\f1c8"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-34::before { content: "\f1c9"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-36::before { content: "\f1ca"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-42::before { content: "\f1cb"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-45::before { content: "\f1cc"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-52::before { content: "\f1cd"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-55::before { content: "\f1ce"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-57::before { content: "\f1cf"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-62::before { content: "\f1d0"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-65::before { content: "\f1d1"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-67::before { content: "\f1d2"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-72::before { content: "\f1d3"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-75::before { content: "\f1d4"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-77::before { content: "\f1d5"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-78::before { content: "\f1d6"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-82::before { content: "\f1d7"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-it-88::before { content: "\f1d8"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-nl-fr::before { content: "\f32f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-nl-li::before { content: "\f330"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-pk-jk::before { content: "\f34e"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-pk-sd::before { content: "\f34f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-pt-20::before { content: "\f356"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-pt-30::before { content: "\f357"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ad::before { content: "\f361"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ba::before { content: "\f362"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-bu::before { content: "\f363"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ce::before { content: "\f364"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-cu::before { content: "\f365"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-da::before { content: "\f366"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-in::before { content: "\f368"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-kb::before { content: "\f369"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-kc::before { content: "\f36a"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-kl::before { content: "\f36b"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ko::before { content: "\f36c"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-kr::before { content: "\f36d"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-mo::before { content: "\f36f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ta::before { content: "\f370"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ty::before { content: "\f371"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-ru-ud::before { content: "\f372"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-sh-ac::before { content: "\f37d"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-sh-hl::before { content: "\f37e"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-sh-ta::before { content: "\f37f"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-tz-zanzibar::before { content: "\f3a6"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-ak::before { content: "\f3af"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-al::before { content: "\f3b0"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-ar::before { content: "\f3b1"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-as::before { content: "\f3b2"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-az::before { content: "\f3b3"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-ca::before { content: "\f3b5"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-co::before { content: "\f3b6"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-dc::before { content: "\f3b8"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-fl::before { content: "\f3b9"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-ga::before { content: "\f3ba"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-gu::before { content: "\f3bb"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-hi::before { content: "\f3bc"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-in::before { content: "\f3bd"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-md::before { content: "\f3be"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-mn::before { content: "\f3bf"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-mo::before { content: "\f3c0"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-mp::before { content: "\f3c1"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-ms::before { content: "\f3c2"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-nc::before { content: "\f3c3"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-nm::before { content: "\f3c4"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-or::before { content: "\f3c5"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-pr::before { content: "\f3c6"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-ri::before { content: "\f3c7"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-sc::before { content: "\f3c8"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-tn::before { content: "\f3c9"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-tx::before { content: "\f3ca"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-um::before { content: "\f3cb"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-vi::before { content: "\f3cc"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-wa::before { content: "\f3cd"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-wi::before { content: "\f3ce"; font-family: "circle-flags-subdivisions" !important; }
+.circle-flag-us-wy::before { content: "\f3cf"; font-family: "circle-flags-subdivisions" !important; }
