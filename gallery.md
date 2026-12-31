@@ -25,6 +25,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/aq.svg" width="96"/><p>Antarctica (<code>aq</code>)</p></div>
   <div><img src="flags/aq-true_south.svg" width="96"/><p>Antarctica (True South)</p></div>
   <div><img src="flags/ar.svg" width="96"/><p>Argentina (<code>ar</code>)</p></div>
+  <div><img src="flags/ar-b.svg" width="96"/><p>Buenos Aires Province (<code>ar-b</code>)</p></div>
   <div><img src="flags/artsakh.svg" width="96"/><p>Artsakh</p></div>
   <div><img src="flags/as.svg" width="96"/><p>American Samoa (<code>as</code>)</p></div>
   <div><img src="flags/at.svg" width="96"/><p>Austria (<code>at</code>)</p></div>
@@ -46,6 +47,8 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/bb.svg" width="96"/><p>Barbados (<code>bb</code>)</p></div>
   <div><img src="flags/bd.svg" width="96"/><p>Bangladesh (<code>bd</code>)</p></div>
   <div><img src="flags/be.svg" width="96"/><p>Belgium (<code>be</code>)</p></div>
+  <div><img src="flags/be-vlg.svg" width="96"/><p>Flanders (<code>be-vlg</code>)</p></div>
+  <div><img src="flags/be-wal.svg" width="96"/><p>Wallonia (<code>be-wal</code>)</p></div>
   <div><img src="flags/bf.svg" width="96"/><p>Burkina Faso (<code>bf</code>)</p></div>
   <div><img src="flags/bg.svg" width="96"/><p>Bulgaria (<code>bg</code>)</p></div>
   <div><img src="flags/bh.svg" width="96"/><p>Bahrain (<code>bh</code>)</p></div>
@@ -59,6 +62,9 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/bq-sa.svg" width="96"/><p>Saba (<code>bq-sa</code>)</p></div>
   <div><img src="flags/bq-se.svg" width="96"/><p>Sint Eustatius (<code>bq-se</code>)</p></div>
   <div><img src="flags/br.svg" width="96"/><p>Brazil (<code>br</code>)</p></div>
+  <div><img src="flags/br-ba.svg" width="96"/><p>Bahia (<code>br-ba</code>)</p></div>
+  <div><img src="flags/br-mg.svg" width="96"/><p>Minas Gerais (<code>br-mg</code>)</p></div>
+  <div><img src="flags/br-sp.svg" width="96"/><p>São Paulo (<code>br-sp</code>)</p></div>
   <div><img src="flags/bs.svg" width="96"/><p>Bahamas (<code>bs</code>)</p></div>
   <div><img src="flags/bt.svg" width="96"/><p>Bhutan (<code>bt</code>)</p></div>
   <div><img src="flags/bv.svg" width="96"/><p>Bouvet Island (<code>bv</code>)</p></div>
@@ -67,8 +73,12 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/by-historical.svg" width="96"/><p>Belarus (historical)</p></div>
   <div><img src="flags/bz.svg" width="96"/><p>Belize (<code>bz</code>)</p></div>
   <div><img src="flags/ca.svg" width="96"/><p>Canada (<code>ca</code>)</p></div>
+  <div><img src="flags/ca-ab.svg" width="96"/><p>Alberta (<code>ca-ab</code>)</p></div>
   <div><img src="flags/ca-bc.svg" width="96"/><p>British Columbia (<code>ca-bc</code>)</p></div>
   <div><img src="flags/ca-nu.svg" width="96"/><p>Nunavut (<code>ca-nu</code>)</p></div>
+  <div><img src="flags/ca-nl.svg" width="96"/><p>Newfoundland and Labrador (<code>ca-nl</code>)</p></div>
+  <div><img src="flags/ca-ns.svg" width="96"/><p>Nova Scotia (<code>ca-ns</code>)</p></div>
+  <div><img src="flags/ca-on.svg" width="96"/><p>Ontario (<code>ca-on</code>)</p></div>
   <div><img src="flags/ca-qc.svg" width="96"/><p>Quebec (<code>ca-qc</code>)</p></div>
   <div><img src="flags/cc.svg" width="96"/><p>Cocos (Keeling) Islands (<code>cc</code>)</p></div>
   <div><img src="flags/cd.svg" width="96"/><p>Congo, Democratic Republic of the (<code>cd</code>)</p></div>
@@ -94,6 +104,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/cy.svg" width="96"/><p>Cyprus (<code>cy</code>)</p></div>
   <div><img src="flags/cz.svg" width="96"/><p>Czechia (<code>cz</code>)</p></div>
   <div><img src="flags/de.svg" width="96"/><p>Germany (<code>de</code>)</p></div>
+  <div><img src="flags/de-by.svg" width="96"/><p>Bavaria (<code>de-by</code>)</p></div>
   <div><img src="flags/dj.svg" width="96"/><p>Djibouti (<code>dj</code>)</p></div>
   <div><img src="flags/dk.svg" width="96"/><p>Denmark (<code>dk</code>)</p></div>
   <div><img src="flags/dm.svg" width="96"/><p>Dominica (<code>dm</code>)</p></div>
@@ -108,6 +119,10 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/eh.svg" width="96"/><p>Western Sahara (<code>eh</code>)</p></div>
   <div><img src="flags/er.svg" width="96"/><p>Eritrea (<code>er</code>)</p></div>
   <div><img src="flags/es.svg" width="96"/><p>Spain (<code>es</code>)</p></div>
+  <div><img src="flags/es-an.svg" width="96"/><p>Andalusia (<code>es-an</code>)</p></div>
+  <div><img src="flags/es-ex.svg" width="96"/><p>Extremadura (<code>es-ex</code>)</p></div>
+  <div><img src="flags/es-md.svg" width="96"/><p>Community of Madrid (<code>es-md</code>)</p></div>
+  <div><img src="flags/es-ri.svg" width="96"/><p>La Rioja (<code>es-ri</code>)</p></div>
   <div><img src="flags/es-variant.svg" width="96"/><p>Spain</p></div>
   <div><img src="flags/es-ar.svg" width="96"/><p>Aragon (<code>es-ar</code>)</p></div>
   <div><img src="flags/es-as.svg" width="96"/><p>Asturias (<code>es-as</code>)</p></div>
@@ -142,6 +157,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/fr-20r.svg" width="96"/><p>Corsica (<code>fr-20r</code>)</p></div>
   <div><img src="flags/fr-bre.svg" width="96"/><p>Brittany (<code>fr-bre</code>)</p></div>
   <div><img src="flags/fr-cp.svg" width="96"/><p>Clipperton Island (<code>fr-cp</code>)</p></div>
+  <div><img src="flags/fr-nor.svg" width="96"/><p>Normandy (<code>fr-nor</code>)</p></div>
   <div><img src="flags/ga.svg" width="96"/><p>Gabon (<code>ga</code>)</p></div>
   <div><img src="flags/gagauz.svg" width="96"/><p>Gagauzia</p></div>
   <div><img src="flags/gb.svg" width="96"/><p>United Kingdom (<code>gb</code>)</p></div>
@@ -223,6 +239,10 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/jm.svg" width="96"/><p>Jamaica (<code>jm</code>)</p></div>
   <div><img src="flags/jo.svg" width="96"/><p>Jordan (<code>jo</code>)</p></div>
   <div><img src="flags/jp.svg" width="96"/><p>Japan (<code>jp</code>)</p></div>
+  <div><img src="flags/jp-01.svg" width="96"/><p>Hokkaido (<code>jp-01</code>)</p></div>
+  <div><img src="flags/jp-13.svg" width="96"/><p>Tokyo (<code>jp-13</code>)</p></div>
+  <div><img src="flags/jp-27.svg" width="96"/><p>Osaka Prefecture (<code>jp-27</code>)</p></div>
+  <div><img src="flags/jp-47.svg" width="96"/><p>Okinawa (<code>jp-47</code>)</p></div>
   <div><img src="flags/kanuri.svg" width="96"/><p>Kanuri</p></div>
   <div><img src="flags/kashubian.svg" width="96"/><p>Kashubians</p></div>
   <div><img src="flags/ke.svg" width="96"/><p>Kenya (<code>ke</code>)</p></div>
@@ -276,6 +296,10 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/mw.svg" width="96"/><p>Malawi (<code>mw</code>)</p></div>
   <div><img src="flags/mx.svg" width="96"/><p>Mexico (<code>mx</code>)</p></div>
   <div><img src="flags/my.svg" width="96"/><p>Malaysia (<code>my</code>)</p></div>
+  <div><img src="flags/my-01.svg" width="96"/><p>Johor (<code>my-01</code>)</p></div>
+  <div><img src="flags/my-10.svg" width="96"/><p>Selangor (<code>my-10</code>)</p></div>
+  <div><img src="flags/my-12.svg" width="96"/><p>Sabah (<code>my-12</code>)</p></div>
+  <div><img src="flags/my-13.svg" width="96"/><p>Sarawak (<code>my-13</code>)</p></div>
   <div><img src="flags/mz.svg" width="96"/><p>Mozambique (<code>mz</code>)</p></div>
   <div><img src="flags/na.svg" width="96"/><p>Namibia (<code>na</code>)</p></div>
   <div><img src="flags/navajo.svg" width="96"/><p>Navajo Nation</p></div>
@@ -302,7 +326,9 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/pg.svg" width="96"/><p>Papua New Guinea (<code>pg</code>)</p></div>
   <div><img src="flags/ph.svg" width="96"/><p>Philippines (<code>ph</code>)</p></div>
   <div><img src="flags/pk.svg" width="96"/><p>Pakistan (<code>pk</code>)</p></div>
+  <div><img src="flags/pk-ba.svg" width="96"/><p>Balochistan (<code>pk-ba</code>)</p></div>
   <div><img src="flags/pk-jk.svg" width="96"/><p>Azad Kashmir (<code>pk-jk</code>)</p></div>
+  <div><img src="flags/pk-pb.svg" width="96"/><p>Punjab (<code>pk-pb</code>)</p></div>
   <div><img src="flags/pk-sd.svg" width="96"/><p>Sindh (<code>pk-sd</code>)</p></div>
   <div><img src="flags/pl.svg" width="96"/><p>Poland (<code>pl</code>)</p></div>
   <div><img src="flags/pm.svg" width="96"/><p>Saint Pierre and Miquelon (<code>pm</code>)</p></div>
@@ -336,6 +362,7 @@ https://hatscripts.github.io/circle-flags/flags/xx.svg
   <div><img src="flags/ru-kr.svg" width="96"/><p>Karelia (<code>ru-kr</code>)</p></div>
   <div><img src="flags/ru-lpr.svg" width="96"/><p>Luhansk People's Republic (<code>ru-lpr</code>)</p></div>
   <div><img src="flags/ru-mo.svg" width="96"/><p>Mordovia (<code>ru-mo</code>)</p></div>
+  <div><img src="flags/ru-sa.svg" width="96"/><p>Sakha (Yakutia) (<code>ru-sa</code>)</p></div>
   <div><img src="flags/ru-ta.svg" width="96"/><p>Tatarstan (<code>ru-ta</code>)</p></div>
   <div><img src="flags/ru-ty.svg" width="96"/><p>Tuva (<code>ru-ty</code>)</p></div>
   <div><img src="flags/ru-ud.svg" width="96"/><p>Udmurtia (<code>ru-ud</code>)</p></div>
@@ -731,15 +758,36 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
 <h2>Other flags</h2>
 
 <div class="container">
+  <div><img src="flags/other/african_union.svg" width="96"><p>African Union</p></div>
+  <div><img src="flags/other/andean_community.svg" width="96"><p>Andean Community</p></div>
+  <div><img src="flags/other/arab_league.svg" width="96"><p>Arab League</p></div>
+  <div><img src="flags/other/asean.svg" width="96"><p>ASEAN</p></div>
+  <div><img src="flags/other/caribbean_community.svg" width="96"><p>Caribbean Community</p></div>
+  <div><img src="flags/other/cefta.svg" width="96"><p>CEFTA</p></div>
+  <div><img src="flags/other/central_american_integration_system.svg" width="96"><p>Central American Integration System</p></div>
   <div><img src="flags/other/checkered.svg" width="96"><p>Checkered</p></div>
+  <div><img src="flags/other/collective_security_treaty_organization.svg" width="96"><p>Collective Security Treaty Organization</p></div>
+  <div><img src="flags/other/commonwealth_of_independent_states.svg" width="96"><p>Commonwealth of Independent States</p></div>
+  <div><img src="flags/other/commonwealth_of_nations.svg" width="96"><p>Commonwealth of Nations</p></div>
   <div><img src="flags/other/earth.svg" width="96"/><p>Earth</p></div>
+  <div><img src="flags/other/efta.svg" width="96"><p>EFTA</p></div>
+  <div><img src="flags/other/francophonie.svg" width="96"><p>Francophonie</p></div>
+  <div><img src="flags/other/gulf_cooperation_council.svg" width="96"><p>Gulf Cooperation Council</p></div>
   <div><img src="flags/other/klingon.svg" width="96"><p>Klingon</p></div>
   <div><img src="flags/other/lgbt.svg" width="96"><p>LGBT</p></div>
   <div><img src="flags/other/lgbt-progress.svg" width="96"><p>Progress Pride</p></div>
   <div><img src="flags/other/lgbt-transgender.svg" width="96"><p>Transgender</p></div>
   <div><img src="flags/other/mars.svg" width="96"/><p>Mars</p></div>
+  <div><img src="flags/other/mercosur.svg" width="96"><p>Mercosur</p></div>
   <div><img src="flags/other/nato.svg" width="96"/><p>NATO</p></div>
+  <div><img src="flags/other/nordic_council.svg" width="96"><p>Nordic Council</p></div>
   <div><img src="flags/other/olympics.svg" width="96"/><p>Olympics</p></div>
+  <div><img src="flags/other/opec.svg" width="96"><p>OPEC</p></div>
+  <div><img src="flags/other/organization_of_turkic_states.svg" width="96"><p>Organization of Turkic States</p></div>
+  <div><img src="flags/other/osce.svg" width="96"><p>OSCE</p></div>
+  <div><img src="flags/other/pacific_community.svg" width="96"><p>Pacific Community</p></div>
   <div><img src="flags/other/pirate.svg" width="96"><p>Pirate</p></div>
+  <div><img src="flags/other/southern_african_development_community.svg" width="96"><p>Southern African Development Community</p></div>
+  <div><img src="flags/other/unesco.svg" width="96"><p>UNESCO</p></div>
   <div><img src="flags/other/united_nations.svg" width="96"/><p>United Nations</p></div>
 </div>
