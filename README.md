@@ -66,6 +66,16 @@ svgo ./flags --recursive --config=svgo.config.js
 
 Then commit the changes, and submit them as a pull request.
 
+### 📐 Design guidelines
+
+- **Keep it recognizable.** A flag should be clear and unambiguous at 16 to 32 pixels.
+- **Stay close to the original.** Squeeze the design to a 1:1 aspect ratio, but don't distort elements such as stars and emblems.
+- **Simplify small details.** Leave out text that is too small to read, or replace it with a plain banner, as in California and North Carolina:<br/><img src="https://hatscripts.github.io/circle-flags/flags/us-ca.svg" width="48"> <img src="https://hatscripts.github.io/circle-flags/flags/us-nc.svg" width="48">
+- **Keep similar flags distinguishable**, such as Chad and Romania:<br/><img src="https://hatscripts.github.io/circle-flags/flags/td.svg" width="48"> <img src="https://hatscripts.github.io/circle-flags/flags/ro.svg" width="48">
+- **Keep edges sharp.** Where possible, align horizontal and vertical edges to a 16×16 grid (multiples of 32 in the 512×512 view box). Three equal stripes are an exception: they are split at 167 and 345.
+- **Keep files small.** Most flags are under 1.5 kB. If a flag is much larger, try to simplify it.
+- **Use the colors** from the palette below.
+
 ### 🎨 The color palette
 
 Submitted flags should conform to the following color palette.<br/> Try to match the flag's original colors with the nearest color from the palette.
