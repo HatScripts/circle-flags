@@ -661,6 +661,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/new.svg" width="96"><p>Newari (<code>new</code>)</p></div>
   <div><img src="flags/language/ng.svg" width="96"><p>Ndonga (<code>ng</code>)</p></div>
   <div><img src="flags/language/nl.svg" width="96"><p>Dutch (<code>nl</code>)</p></div>
+  <div><img src="flags/language/nl-be.svg" width="96"><p>Dutch (Belgium) (<code>nl-be</code>)</p></div>
   <div><img src="flags/language/nn.svg" width="96"><p>Norwegian Nynorsk (<code>nn</code>)</p></div>
   <div><img src="flags/language/no.svg" width="96"><p>Norwegian (<code>no</code>)</p></div>
   <div><img src="flags/language/non.svg" width="96"><p>Old Norse (<code>non</code>)</p></div>
