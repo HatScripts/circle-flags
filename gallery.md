@@ -636,15 +636,36 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
 <h2>Other flags</h2>
 
 <div class="container">
+  <div><img src="flags/other/african_union.svg" width="96"><p>African Union</p></div>
+  <div><img src="flags/other/andean_community.svg" width="96"><p>Andean Community</p></div>
+  <div><img src="flags/other/arab_league.svg" width="96"><p>Arab League</p></div>
+  <div><img src="flags/other/asean.svg" width="96"><p>ASEAN</p></div>
+  <div><img src="flags/other/caribbean_community.svg" width="96"><p>Caribbean Community</p></div>
+  <div><img src="flags/other/cefta.svg" width="96"><p>CEFTA</p></div>
+  <div><img src="flags/other/central_american_integration_system.svg" width="96"><p>Central American Integration System</p></div>
   <div><img src="flags/other/checkered.svg" width="96"><p>Checkered</p></div>
+  <div><img src="flags/other/collective_security_treaty_organization.svg" width="96"><p>Collective Security Treaty Organization</p></div>
+  <div><img src="flags/other/commonwealth_of_independent_states.svg" width="96"><p>Commonwealth of Independent States</p></div>
+  <div><img src="flags/other/commonwealth_of_nations.svg" width="96"><p>Commonwealth of Nations</p></div>
   <div><img src="flags/other/earth.svg" width="96"/><p>Earth</p></div>
+  <div><img src="flags/other/efta.svg" width="96"><p>EFTA</p></div>
+  <div><img src="flags/other/francophonie.svg" width="96"><p>Francophonie</p></div>
+  <div><img src="flags/other/gulf_cooperation_council.svg" width="96"><p>Gulf Cooperation Council</p></div>
   <div><img src="flags/other/klingon.svg" width="96"><p>Klingon</p></div>
   <div><img src="flags/other/lgbt.svg" width="96"><p>LGBT</p></div>
   <div><img src="flags/other/lgbt-progress.svg" width="96"><p>Progress Pride</p></div>
   <div><img src="flags/other/lgbt-transgender.svg" width="96"><p>Transgender</p></div>
   <div><img src="flags/other/mars.svg" width="96"/><p>Mars</p></div>
+  <div><img src="flags/other/mercosur.svg" width="96"><p>Mercosur</p></div>
   <div><img src="flags/other/nato.svg" width="96"/><p>NATO</p></div>
+  <div><img src="flags/other/nordic_council.svg" width="96"><p>Nordic Council</p></div>
   <div><img src="flags/other/olympics.svg" width="96"/><p>Olympics</p></div>
+  <div><img src="flags/other/opec.svg" width="96"><p>OPEC</p></div>
+  <div><img src="flags/other/organization_of_turkic_states.svg" width="96"><p>Organization of Turkic States</p></div>
+  <div><img src="flags/other/osce.svg" width="96"><p>OSCE</p></div>
+  <div><img src="flags/other/pacific_community.svg" width="96"><p>Pacific Community</p></div>
   <div><img src="flags/other/pirate.svg" width="96"><p>Pirate</p></div>
+  <div><img src="flags/other/southern_african_development_community.svg" width="96"><p>Southern African Development Community</p></div>
+  <div><img src="flags/other/unesco.svg" width="96"><p>UNESCO</p></div>
   <div><img src="flags/other/united_nations.svg" width="96"/><p>United Nations</p></div>
 </div>
