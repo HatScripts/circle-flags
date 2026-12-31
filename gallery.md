@@ -525,6 +525,8 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/cy.svg" width="96"><p>Welsh (<code>cy</code>)</p></div>
   <div><img src="flags/language/da.svg" width="96"><p>Danish (<code>da</code>)</p></div>
   <div><img src="flags/language/de.svg" width="96"><p>German (<code>de</code>)</p></div>
+  <div><img src="flags/language/de-at.svg" width="96"><p>German (Austria) (<code>de-at</code>)</p></div>
+  <div><img src="flags/language/de-ch.svg" width="96"><p>German (Switzerland) (<code>de-ch</code>)</p></div>
   <div><img src="flags/language/din.svg" width="96"><p>Dinka (<code>din</code>)</p></div>
   <div><img src="flags/language/doi.svg" width="96"><p>Dogri (<code>doi</code>)</p></div>
   <div><img src="flags/language/dsb.svg" width="96"><p>Lower Sorbian (<code>dsb</code>)</p></div>
