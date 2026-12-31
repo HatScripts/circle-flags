@@ -1,7 +1,27 @@
+// Safari draws a mask blurry, so use a clipPath instead: https://bugs.webkit.org/show_bug.cgi?id=125289
+const maskToClipPath = {
+  name: 'maskToClipPath',
+  fn: () => ({
+    element: {
+      enter: ({ name, attributes }, parent) => {
+        if (name === 'mask' || parent.name === 'mask') delete attributes.fill
+        if (attributes.mask) {
+          attributes['clip-path'] = attributes.mask
+          delete attributes.mask
+        }
+      },
+      exit: node => {
+        if (node.name === 'mask') node.name = 'clipPath'
+      }
+    }
+  })
+}
+
 module.exports = {
   multipass: true,
   floatPrecision: 1,
   plugins: [
+    maskToClipPath,
     {
       name: 'removeAttrs',
       params: {

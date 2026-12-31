@@ -66,7 +66,13 @@ To contribute, you need to have the latest version of [svgo](https://github.com/
 
 First, edit the relevant SVG files in the `flags/` directory.
 
-Then run `svgo` to optimize the SVG files:
+A new flag is a 512×512 SVG, cut to a circle with a `clipPath` (not a `mask`, which is [blurry in Safari](https://bugs.webkit.org/show_bug.cgi?id=125289)):
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><clipPath id="a"><circle cx="256" cy="256" r="256"/></clipPath><g clip-path="url(#a)">...</g></svg>
+```
+
+Then run `svgo` to optimize the SVG files. It also turns a `mask` into a `clipPath`:
 
 ```sh
 svgo ./flags --recursive --config=svgo.config.js
