@@ -552,6 +552,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/eo.svg" width="96"><p>Esperanto (<code>eo</code>)</p></div>
   <div><img src="flags/language/es.svg" width="96"><p>Spanish (<code>es</code>)</p></div>
   <div><img src="flags/language/es-mx.svg" width="96"><p>Spanish (Mexico) (<code>es-mx</code>)</p></div>
+  <div><img src="flags/language/es-us.svg" width="96"><p>Spanish (United States) (<code>es-us</code>)</p></div>
   <div><img src="flags/language/et.svg" width="96"><p>Estonian (<code>et</code>)</p></div>
   <div><img src="flags/language/eu.svg" width="96"><p>Basque (<code>eu</code>)</p></div>
   <div><img src="flags/language/fa.svg" width="96"><p>Persian (<code>fa</code>)</p></div>
