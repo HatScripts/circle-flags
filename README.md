@@ -47,7 +47,7 @@ If you want to install the flags as a dependency, you can use the community-main
 npm install circle-flags
 ```
 
-New flags are included after its next release. To get the latest flags, you can install from this GitHub repository instead:
+To get flags that are not in the package yet, you can install from this GitHub repository instead:
 
 ```sh
 npm install https://github.com/HatScripts/circle-flags
